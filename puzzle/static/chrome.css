@@ -772,3 +772,14 @@ html { scroll-padding-top: 96px; }
 
 /* ticker removed for apex aesthetic parity — reveal the theme.js-injected header toggle on desktop */
 .theme-toggle-mobile{ display:inline-flex; }
+
+/* === the family bar's mark (2026-12-26), as deepdive and the other properties write it ===
+   bar3.css sets `.bar.bar-v2 .door img { display:block }`, so both marks would show without these;
+   !important is load-bearing. One mark per theme: cream on dark, plum on light. */
+html:not([data-theme="light"]) .rr-mark.rr-mark-lt { display: none !important; }
+html[data-theme="light"] .rr-mark.rr-mark-dk { display: none !important; }
+.bar.bar-v2 .door .rr-mark { width: 34px; height: 34px; display: block; flex: none; }
+.bar.bar-v2 .door .nm .q { letter-spacing: .06em; color: var(--text); }
+.bar.bar-v2 .door .nm .s { font-style: italic; letter-spacing: .02em; padding-right: .06em; }
+@media (max-width: 900px) { .bar.bar-v2 .door .rr-mark { width: 30px; height: 30px; } }
+@media (max-width: 420px) { .bar.bar-v2 .door .rr-mark { width: 28px; height: 28px; } }

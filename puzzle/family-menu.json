@@ -1,0 +1,44 @@
+{
+  "_about": "THE menu behind the name on every Resolve property. One list, the same order everywhere. Billy, 2026-10-22: same full menu on every site; nba, wnba, nfl, nhl, pwhl, mlb, tennis, golf, futbol (college joins once it is live); fantasy reads 'fantasy basketball' / 'fantasy football'. Change it here first, then copy this file to each property and re-bake (tools/family_menu.py). tools/check_family_menu.py compares every live property against this file.",
+  "version": 1,
+  "featured": [
+    {"key": "oracle", "label": "oracle", "sub": "ask it anything about any sport", "href": "https://oracle.resolveresearcher.com"},
+    {"key": "brief", "label": "the brief", "sub": "only what you care about, on one page", "href": "https://profile.resolveresearcher.com/brief/"}
+  ],
+  "groups": [
+    {"key": "sports", "label": "sports", "items": [
+      {"key": "sportshome", "label": "sports home", "href": "https://resolveresearcher.com/sportshome/", "hub": true},
+      {"key": "nba", "label": "nba", "href": "https://nba.resolveresearcher.com"},
+      {"key": "wnba", "label": "wnba", "href": "https://wnba.resolveresearcher.com"},
+      {"key": "nfl", "label": "nfl", "href": "https://nfl.resolveresearcher.com"},
+      {"key": "nhl", "label": "nhl", "href": "https://nhl.resolveresearcher.com"},
+      {"key": "pwhl", "label": "pwhl", "href": "https://pwhl.resolveresearcher.com"},
+      {"key": "mlb", "label": "mlb", "href": "https://mlb.resolveresearcher.com"},
+      {"key": "tennis", "label": "tennis", "href": "https://tennis.resolveresearcher.com"},
+      {"key": "golf", "label": "golf", "href": "https://golf.resolveresearcher.com"},
+      {"key": "futbol", "label": "futbol", "href": "https://futbol.resolveresearcher.com"}
+    ]},
+    {"key": "fantasy", "label": "fantasy leagues", "items": [
+      {"key": "fantasy-nba", "label": "fantasy basketball", "href": "https://fantasy.resolveresearcher.com/nba"},
+      {"key": "fantasy-nfl", "label": "fantasy football", "href": "https://fantasy.resolveresearcher.com/nfl"}
+    ]},
+    {"key": "ai", "label": "tech", "items": [
+      {"key": "tech", "label": "tech home", "href": "https://resolveresearcher.com/tech/", "hub": true},
+      {"key": "aitools", "label": "ai tools", "href": "https://resolveresearcher.com/tech/ai-tools/"},
+      {"key": "tokens", "label": "buy tokens", "href": "https://resolveresearcher.com/pricing/", "modal": "buy-tokens"},
+      {"key": "detector", "label": "detector", "href": "https://detector.resolveresearcher.com"},
+      {"key": "deepdive", "label": "deepdive", "href": "https://deepdive.resolveresearcher.com"},
+      {"key": "tlon", "label": "tlön", "href": "https://tlon.resolveresearcher.com"}
+    ]},
+    {"key": "site", "label": "resolve research", "items": [
+      {"key": "home", "label": "home", "href": "https://resolveresearcher.com/", "hub": true},
+      {"key": "writings", "label": "writings", "href": "https://resolveresearcher.com/writings/"},
+      {"key": "sportswriting", "label": "sports writing", "href": "https://resolveresearcher.com/sports-writings/"},
+      {"key": "forum", "label": "forum", "href": "https://resolveresearcher.com/forum/"},
+      {"key": "about", "label": "about", "href": "https://resolveresearcher.com/about/"},
+      {"key": "pricing", "label": "pricing", "href": "https://resolveresearcher.com/pricing/"}
+    ]}
+  ],
+  "login": {"label": "log in", "href": "https://resolveresearcher.com/login/"},
+  "account": {"label": "account", "href": "https://profile.resolveresearcher.com/profile/"}
+}
