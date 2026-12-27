@@ -33,10 +33,12 @@
      sans, Chivo Mono for eyebrows and keys — the same three faces and the same
      fallbacks as every other surface in the family. -->
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Mulish:wght@400;500;600&family=Chivo+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<!-- ⭐ THE DOOR: one bar on every surface in the family. -->
-<link rel="stylesheet" href="https://resolveresearcher.com/assets/bar.css?v=2">
-<script defer src="https://resolveresearcher.com/assets/bar.js"></script>
-<link rel="stylesheet" href="/static/chrome.css?v=2">
+<!-- ⭐ THE FAMILY BAR (2026-12-26): apex's bar3 kit, loaded from apex like theme.css above, so it can never fork.
+     The menu behind the name is baked from puzzle/family-menu.json (a byte-identical copy of apex's
+     assets/family-menu.json) by tools/family_menu.py; tests/test_one_menu.py fails on drift. -->
+<link rel="stylesheet" href="https://resolveresearcher.com/assets/bar3.css">
+<script defer src="https://resolveresearcher.com/assets/bar3.js"></script>
+<link rel="stylesheet" href="/static/chrome.css?v=3">
 <link rel="stylesheet" href="/static/oracle.css?v=19">
 <link rel="stylesheet" href="/static/puzzle.css?v=6">
 <!-- ⛔⛔ `render=explicit`, AND THAT IS THE FIX, NOT A PREFERENCE.
@@ -83,88 +85,88 @@
 </head>
 <body>
 
-<!-- ⛔⛔ THE FAMILY'S DOOR, COPIED FROM THE ORACLE AND NOT FROM APEX.
-     apex links its own pages relatively (`/writings/`, `/sportshome/`);
-     on a subdomain every one of those 404s. The Oracle is already on a
-     subdomain and fully-qualifies them, so its block is the correct one.
-     ⏭ töln itself is NOT yet a row in this door -- that is an apex
-     change, in Billy's repo, and is not made from here. -->
+<!-- ⛔⛔ THE FAMILY BAR. The menu between the AUTO markers is generated, never typed: change apex's
+     family-menu.json, copy it to puzzle/family-menu.json, then
+     python tools/family_menu.py write --menu puzzle/family-menu.json --host tlon.resolveresearcher.com puzzle/static/index.html
+     On a phone bar3.js moves .bar-tools into the panel's foot; there is no separate drawer. -->
 <header class="bar bar-v2">
   <div class="door-wrap">
     <button class="door" type="button" aria-haspopup="true" aria-expanded="false"
-            aria-label="resolve research, open the menu">
-      <img src="https://resolveresearcher.com/assets/rr-logo.png" alt="">
-      <span class="nm"><span class="q">resolve</span> <span class="s">oracle</span></span>
+            aria-label="resolve tlön, open the menu">
+      <img class="rr-mark rr-mark-dk" src="https://resolveresearcher.com/assets/brand/v6/mark/resolve-mark-dark.svg" alt="" width="34" height="34"><img class="rr-mark rr-mark-lt" src="https://resolveresearcher.com/assets/brand/v6/mark/resolve-mark-light.svg" alt="" aria-hidden="true" width="34" height="34">
+      <span class="nm"><span class="q">resolve</span> <span class="s">tlön</span></span>
       <span class="car" aria-hidden="true">&#9662;</span>
     </button>
     <div class="door-panel" hidden>
-      <a class="dp-oracle" href="https://oracle.resolveresearcher.com">
-        <span class="dot" aria-hidden="true">&#9679;</span>
-        <span><b>ai home</b><span>every tool on one page</span></span>
-      </a>
-      <span class="dp-label">projections</span>
+      <div class="dp-here">
+        <span class="dp-label">tlön</span>
+        <div class="dp-grid">
+          <a class="on" aria-current="page" href="/">the bench</a>
+        </div>
+      </div>
+      <!-- AUTO:family-menu:start here=tlon -->
+      <a class="dp-feature dp-oracle" href="https://oracle.resolveresearcher.com"><span class="dot" aria-hidden="true">&#9679;</span><span><b>oracle</b><span>ask it anything about any sport</span></span></a>
+      <a class="dp-feature dp-brief" href="https://profile.resolveresearcher.com/brief/"><span class="dot" aria-hidden="true">&#9679;</span><span><b>the brief</b><span>only what you care about, on one page</span></span></a>
+      <div class="dp-group" data-group="sports">
+      <span class="dp-label">sports</span>
       <div class="dp-grid">
         <a class="hub" href="https://resolveresearcher.com/sportshome/">sports home</a>
         <a href="https://nba.resolveresearcher.com">nba</a>
         <a href="https://wnba.resolveresearcher.com">wnba</a>
         <a href="https://nfl.resolveresearcher.com">nfl</a>
-        <a href="https://nhl.resolveresearcher.com">hockey</a>
+        <a href="https://nhl.resolveresearcher.com">nhl</a>
+        <a href="https://pwhl.resolveresearcher.com">pwhl</a>
         <a href="https://mlb.resolveresearcher.com">mlb</a>
-        <a href="https://pga.resolveresearcher.com">golf</a>
-        <a href="https://futbol.resolveresearcher.com">futbol</a>
         <a href="https://tennis.resolveresearcher.com">tennis</a>
+        <a href="https://golf.resolveresearcher.com">golf</a>
+        <a href="https://futbol.resolveresearcher.com">futbol</a>
       </div>
-      <span class="dp-label">tools</span>
-      <div class="dp-grid">
-        <a class="hub" href="https://resolveresearcher.com/aihome/">ai home</a>
-        <a data-modal="buy-tokens" href="https://resolveresearcher.com/pricing/">buy tokens</a>
-        <a data-modal="buy-oracle" href="https://resolveresearcher.com/pricing/">buy questions</a>
-        <a href="https://detector.resolveresearcher.com">detector</a>
-        <a href="https://deepdive.resolveresearcher.com">deepdive</a>
-        <a href="https://resolveresearcher.com/osint/">osint</a>
       </div>
+      <div class="dp-group" data-group="fantasy">
       <span class="dp-label">fantasy leagues</span>
       <div class="dp-grid">
-        <a href="https://fbb.resolveresearcher.com">resolve fbb</a>
-        <a href="https://ffb.resolveresearcher.com">resolve ffb</a>
+        <a href="https://fantasy.resolveresearcher.com/nba">fantasy basketball</a>
+        <a href="https://fantasy.resolveresearcher.com/nfl">fantasy football</a>
       </div>
-      <div class="dp-site">
-        <span class="dp-label">the site</span>
-        <div class="dp-grid">
-          <a href="https://resolveresearcher.com/">home</a>
-          <a href="https://resolveresearcher.com/writings/">writings</a>
-          <a href="https://resolveresearcher.com/about/">about</a>
-          <a href="https://resolveresearcher.com/pricing/">pricing</a>
-        </div>
       </div>
+      <div class="dp-group" data-group="ai">
+      <span class="dp-label">tech</span>
+      <div class="dp-grid">
+        <a class="hub" href="https://resolveresearcher.com/tech/">tech home</a>
+        <a href="https://resolveresearcher.com/tech/ai-tools/">ai tools</a>
+        <a data-modal="buy-tokens" href="https://resolveresearcher.com/pricing/">buy tokens</a>
+        <a href="https://detector.resolveresearcher.com">detector</a>
+        <a href="https://deepdive.resolveresearcher.com">deepdive</a>
+        <a class="on" aria-current="true" href="/">tlön</a>
+      </div>
+      </div>
+      <div class="dp-group" data-group="site">
+      <span class="dp-label">resolve research</span>
+      <div class="dp-grid">
+        <a class="hub" href="https://resolveresearcher.com/">home</a>
+        <a href="https://resolveresearcher.com/writings/">writings</a>
+        <a href="https://resolveresearcher.com/sports-writings/">sports writing</a>
+        <a href="https://resolveresearcher.com/forum/">forum</a>
+        <a href="https://resolveresearcher.com/about/">about</a>
+        <a href="https://resolveresearcher.com/pricing/">pricing</a>
+      </div>
+      </div>
+      <!-- AUTO:family-menu:end -->
     </div>
   </div>
-  <nav class="bar-nav" aria-label="primary">
-    <a href="https://resolveresearcher.com/">home</a>
-    <a href="https://resolveresearcher.com/writings/">writings</a>
-    <a href="https://resolveresearcher.com/about/">about</a>
-    <a href="https://resolveresearcher.com/pricing/">pricing</a>
+  <nav class="bar-nav" aria-label="tlön">
+    <a class="on" aria-current="page" href="/">the bench</a>
   </nav>
   <div class="bar-tools">
-    <!-- ⛔ BOTH ENTRY POINTS STAY. The old bar carried a quiet "log in" and a
-         filled "sign up"; the door bar's single CTA would have dropped the
-         sign-up one, which is a conversion change and not an aesthetic one.
-         Both keep their data-modal so buying and joining still happen in a
-         panel on this page — tools/no_redirect_sweep.py enforces that. -->
-    <a class="bar-quiet" data-auth-out data-modal="login" href="https://resolveresearcher.com/login/"><span class="lbl">log in</span></a>
-    <!-- ⛔ aria-label BECAUSE THE TEXT IS HIDDEN AT MOBILE WIDTH. The
-         `.lbl` span is display:none under the bar's breakpoint, which
-         leaves an anchor containing nothing but an icon font glyph -- a
-         screen reader announces "link" and stops. Caught by reading the
-         accessibility tree at 390px during the v1 audit; invisible at
-         desktop width, where the label is present. -->
-    <a class="bar-cta" aria-label="sign up" data-auth-out data-modal="signup" href="https://resolveresearcher.com/signup/"><i class="ph ph-arrow-right"></i><span class="lbl">sign up</span></a>
-    <a class="bar-cta" aria-label="account" data-auth-in href="https://profile.resolveresearcher.com/profile/"><i class="ph ph-user-circle"></i><span class="lbl">account</span></a>
+    <button class="theme-toggle theme-toggle-mobile" type="button"
+            aria-label="switch to light mode" title="switch to light mode">
+      <i class="ph ph-sun" aria-hidden="true"></i>
+    </button>
+    <!-- THE one sign-in control (the family rule since 2026-10-22). theme.js turns it into "account" once
+         signed in. aria-label because the text is hidden at phone width. -->
+    <a class="bar-cta" aria-label="log in" data-modal="login" href="https://resolveresearcher.com/login/?next=https%3A%2F%2Ftlon.resolveresearcher.com%2F"><i class="ph ph-user-circle" aria-hidden="true"></i><span class="lbl">log in</span></a>
   </div>
-  <button class="hamburger" type="button" aria-label="open menu" aria-expanded="false"
-          aria-controls="mobile-drawer" data-drawer-open>
-    <i class="ph ph-list"></i>
-  </button>
+  <button class="menu-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="open the menu">&#9776;</button>
 </header>
 
 <!-- ⛔⛔ `<main id="main-content">` IS LOAD-BEARING, NOT SEMANTIC TIDINESS.
